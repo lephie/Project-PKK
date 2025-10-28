@@ -11,7 +11,7 @@ const Imagessliders = () => {
       <div className="margin-0">
     <Swiper
       modules={[Navigation, Pagination, A11y]}
-      spaceBetween={65}
+      spaceBetween={40}
       slidesPerView={1}
       navigation ={{
         prevEl : "prev-button",
@@ -27,6 +27,7 @@ const Imagessliders = () => {
           alt="Matchaa promos"
           width={412}
           height={326}
+          priority
         />
       </SwiperSlide>
       <SwiperSlide>
@@ -35,6 +36,7 @@ const Imagessliders = () => {
           alt="Matchaa promos"
           width={412}
           height={326}
+          priority
         />
       </SwiperSlide>
       <SwiperSlide>
@@ -43,6 +45,7 @@ const Imagessliders = () => {
           alt="Matchaa promos"
           width={412}
           height={326}
+          priority
         />
       </SwiperSlide>
     </Swiper>

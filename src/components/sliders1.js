@@ -1,4 +1,4 @@
-'use client';
+'use client'
 import Image from "next/image";
 import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
@@ -6,10 +6,11 @@ import { Navigation, Pagination, A11y } from 'swiper/modules';
 
 
 const Sliders1 = () => {
-
+return(
+  <div className="margin-0">
   <Swiper
     modules={[Navigation, Pagination, A11y]}
-    spaceBetween={50}
+    spaceBetween={30}
     slidesPerView={1}
     navigation={{
       prevEl: "prev-button",
@@ -25,6 +26,7 @@ const Sliders1 = () => {
         alt="Banner Coffee"
         width={375}
         height={100}
+        loading="lazy"
       />
     </SwiperSlide>
     <SwiperSlide>
@@ -33,6 +35,7 @@ const Sliders1 = () => {
         alt="Banner Coffee"
         width={375}
         height={100}
+        loading="lazy"
       />
     </SwiperSlide>
     <SwiperSlide>
@@ -41,10 +44,13 @@ const Sliders1 = () => {
         alt="Banner Coffee"
         width={375}
         height={100}
+        loading="lazy"
       />
     </SwiperSlide>
 
   </Swiper>
+  </div>
+)
 }
 
 export default Sliders1;
