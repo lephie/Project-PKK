@@ -9,6 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "autoprefixer": "^10.4.21",
     "next": "15.5.6",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
@@ -31,7 +32,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/lephie/Project-PKK/issues"
   },
